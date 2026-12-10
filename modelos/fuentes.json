@@ -1,0 +1,65 @@
+{
+ "nota": "Paquetes CC0 candidatos (PLAN v3, M1), verificados el 2026-11-25. Las paginas existen y dicen CC0, pero ninguno se puede bajar sin JavaScript: Kenney arma un link firmado con fetch('/download-link/...') y sin la sesion del navegador responde 403; Quaternius baja por la API de itch.io. Cuentan como 'no encontrado' y sus modelos los hacen los scripts de blender/. Para sumar uno: completar url (https, mismo dominio que la pagina), correr descargar.py y anotar el sha256.",
+ "paquetes": [
+  {
+   "nombre": "kenney-pirate-kit",
+   "autor": "Kenney",
+   "pagina": "https://kenney.nl/assets/pirate-kit",
+   "url": null,
+   "licencia": "CC0",
+   "sha256": "",
+   "estado": "descarga solo con JavaScript (link firmado); 403 sin sesion",
+   "modelos": ["tesoro-cofre", "barril", "cajon", "roca-1", "roca-2", "roca-3"]
+  },
+  {
+   "nombre": "kenney-watercraft-kit",
+   "autor": "Kenney",
+   "pagina": "https://kenney.nl/assets/watercraft-kit",
+   "url": null,
+   "licencia": "CC0",
+   "sha256": "",
+   "estado": "descarga solo con JavaScript (link firmado); 403 sin sesion",
+   "modelos": ["bote-1", "bote-2", "bote-3", "boya"]
+  },
+  {
+   "nombre": "kenney-fantasy-town-kit",
+   "autor": "Kenney",
+   "pagina": "https://kenney.nl/assets/fantasy-town-kit",
+   "url": null,
+   "licencia": "CC0",
+   "sha256": "",
+   "estado": "descarga solo con JavaScript (link firmado); 403 sin sesion",
+   "modelos": ["casa-1", "casa-2", "casa-3", "casa-4"]
+  },
+  {
+   "nombre": "kenney-nature-kit",
+   "autor": "Kenney",
+   "pagina": "https://kenney.nl/assets/nature-kit",
+   "url": null,
+   "licencia": "CC0",
+   "sha256": "",
+   "estado": "descarga solo con JavaScript (link firmado); 403 sin sesion",
+   "modelos": ["roca-1", "roca-2", "alga-1"]
+  },
+  {
+   "nombre": "kenney-mini-characters",
+   "autor": "Kenney",
+   "pagina": "https://kenney.nl/assets/mini-characters",
+   "url": null,
+   "licencia": "CC0",
+   "sha256": "",
+   "estado": "descarga solo con JavaScript (link firmado); 403 sin sesion",
+   "modelos": ["poblador-1", "poblador-2", "poblador-3"]
+  },
+  {
+   "nombre": "quaternius-cute-fish",
+   "autor": "Quaternius",
+   "pagina": "https://quaternius.com/packs/cutefish.html",
+   "url": null,
+   "licencia": "CC0",
+   "sha256": "",
+   "estado": "descarga por la API de itch.io (JavaScript)",
+   "modelos": ["criatura-glimmerfish", "criatura-moonscale"]
+  }
+ ]
+}

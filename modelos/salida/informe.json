@@ -1,0 +1,552 @@
+{
+ "acantilado": {
+  "lote": "horizonte",
+  "triangulos": 318,
+  "tam": [
+   300.0,
+   66.515,
+   97.84
+  ],
+  "origen": "blender"
+ },
+ "alga-1": {
+  "lote": "fondo",
+  "triangulos": 680,
+  "tam": [
+   6.005,
+   5.101,
+   10.0
+  ],
+  "origen": "blender"
+ },
+ "alga-2": {
+  "lote": "fondo",
+  "triangulos": 836,
+  "tam": [
+   5.07,
+   3.567,
+   10.0
+  ],
+  "origen": "blender"
+ },
+ "ancla": {
+  "lote": "fondo",
+  "triangulos": 326,
+  "tam": [
+   6.558,
+   0.763,
+   8.0
+  ],
+  "origen": "blender"
+ },
+ "arpon": {
+  "lote": "combate",
+  "triangulos": 108,
+  "tam": [
+   0.478,
+   3.0,
+   0.302
+  ],
+  "origen": "blender"
+ },
+ "barril": {
+  "lote": "pueblo",
+  "triangulos": 292,
+  "tam": [
+   2.996,
+   3.0,
+   2.819
+  ],
+  "origen": "blender"
+ },
+ "bote-1": {
+  "lote": "pueblo",
+  "triangulos": 364,
+  "tam": [
+   13.358,
+   14.0,
+   2.63
+  ],
+  "origen": "blender"
+ },
+ "bote-2": {
+  "lote": "pueblo",
+  "triangulos": 496,
+  "tam": [
+   6.75,
+   18.0,
+   10.35
+  ],
+  "origen": "blender"
+ },
+ "bote-3": {
+  "lote": "pueblo",
+  "triangulos": 540,
+  "tam": [
+   8.64,
+   24.0,
+   15.36
+  ],
+  "origen": "blender"
+ },
+ "boya": {
+  "lote": "pueblo",
+  "triangulos": 260,
+  "tam": [
+   1.903,
+   1.813,
+   3.0
+  ],
+  "origen": "blender"
+ },
+ "cajon": {
+  "lote": "pueblo",
+  "triangulos": 204,
+  "tam": [
+   3.0,
+   3.0,
+   3.0
+  ],
+  "origen": "blender"
+ },
+ "casa-1": {
+  "lote": "pueblo",
+  "triangulos": 464,
+  "tam": [
+   16.0,
+   13.777,
+   15.248
+  ],
+  "origen": "blender"
+ },
+ "casa-2": {
+  "lote": "pueblo",
+  "triangulos": 692,
+  "tam": [
+   11.731,
+   12.622,
+   16.0
+  ],
+  "origen": "blender"
+ },
+ "casa-3": {
+  "lote": "pueblo",
+  "triangulos": 416,
+  "tam": [
+   16.0,
+   14.017,
+   10.196
+  ],
+  "origen": "blender"
+ },
+ "casa-4": {
+  "lote": "pueblo",
+  "triangulos": 440,
+  "tam": [
+   16.0,
+   13.31,
+   12.891
+  ],
+  "origen": "blender"
+ },
+ "compuerta-panel": {
+  "lote": "combate",
+  "triangulos": 476,
+  "tam": [
+   40.0,
+   40.0,
+   2.325
+  ],
+  "origen": "blender"
+ },
+ "compuerta-trozo": {
+  "lote": "combate",
+  "triangulos": 68,
+  "tam": [
+   6.0,
+   6.0,
+   2.025
+  ],
+  "origen": "blender"
+ },
+ "coral-1": {
+  "lote": "fondo",
+  "triangulos": 2112,
+  "tam": [
+   6.0,
+   4.815,
+   5.268
+  ],
+  "origen": "blender"
+ },
+ "coral-2": {
+  "lote": "fondo",
+  "triangulos": 1120,
+  "tam": [
+   6.0,
+   5.482,
+   3.847
+  ],
+  "origen": "blender"
+ },
+ "coral-3": {
+  "lote": "fondo",
+  "triangulos": 116,
+  "tam": [
+   6.0,
+   1.276,
+   4.165
+  ],
+  "origen": "blender"
+ },
+ "criatura-abyssseraph": {
+  "lote": "criaturas",
+  "triangulos": 1044,
+  "tam": [
+   5.168,
+   6.0,
+   1.75
+  ],
+  "origen": "blender"
+ },
+ "criatura-bubblejelly": {
+  "lote": "criaturas",
+  "triangulos": 1076,
+  "tam": [
+   1.712,
+   1.656,
+   2.5
+  ],
+  "origen": "blender"
+ },
+ "criatura-dusksquid": {
+  "lote": "criaturas",
+  "triangulos": 792,
+  "tam": [
+   0.83,
+   3.0,
+   0.55
+  ],
+  "origen": "blender"
+ },
+ "criatura-echoeel": {
+  "lote": "criaturas",
+  "triangulos": 704,
+  "tam": [
+   0.795,
+   4.0,
+   0.786
+  ],
+  "origen": "blender"
+ },
+ "criatura-glimmerfish": {
+  "lote": "criaturas",
+  "triangulos": 512,
+  "tam": [
+   0.86,
+   2.0,
+   0.851
+  ],
+  "origen": "blender"
+ },
+ "criatura-gloomangler": {
+  "lote": "criaturas",
+  "triangulos": 608,
+  "tam": [
+   1.988,
+   3.5,
+   1.902
+  ],
+  "origen": "blender"
+ },
+ "criatura-lanternray": {
+  "lote": "criaturas",
+  "triangulos": 768,
+  "tam": [
+   3.037,
+   4.0,
+   0.564
+  ],
+  "origen": "blender"
+ },
+ "criatura-moonscale": {
+  "lote": "criaturas",
+  "triangulos": 468,
+  "tam": [
+   2.273,
+   4.5,
+   3.582
+  ],
+  "origen": "blender"
+ },
+ "criatura-prismjelly": {
+  "lote": "criaturas",
+  "triangulos": 588,
+  "tam": [
+   2.125,
+   2.33,
+   3.5
+  ],
+  "origen": "blender"
+ },
+ "criatura-starmaw": {
+  "lote": "criaturas",
+  "triangulos": 708,
+  "tam": [
+   2.968,
+   5.0,
+   2.685
+  ],
+  "origen": "blender"
+ },
+ "criatura-voideel": {
+  "lote": "criaturas",
+  "triangulos": 1008,
+  "tam": [
+   0.932,
+   5.0,
+   0.903
+  ],
+  "origen": "blender"
+ },
+ "cristal": {
+  "lote": "fondo",
+  "triangulos": 180,
+  "tam": [
+   3.399,
+   3.346,
+   6.0
+  ],
+  "origen": "blender"
+ },
+ "faro": {
+  "lote": "horizonte",
+  "triangulos": 268,
+  "tam": [
+   13.412,
+   12.425,
+   30.0
+  ],
+  "origen": "blender"
+ },
+ "farol": {
+  "lote": "pueblo",
+  "triangulos": 100,
+  "tam": [
+   2.044,
+   0.96,
+   6.0
+  ],
+  "origen": "blender"
+ },
+ "isla-1": {
+  "lote": "horizonte",
+  "triangulos": 910,
+  "tam": [
+   160.0,
+   118.31,
+   67.258
+  ],
+  "origen": "blender"
+ },
+ "isla-2": {
+  "lote": "horizonte",
+  "triangulos": 620,
+  "tam": [
+   120.0,
+   79.776,
+   89.216
+  ],
+  "origen": "blender"
+ },
+ "jefe-anguila": {
+  "lote": "combate",
+  "triangulos": 1016,
+  "tam": [
+   7.034,
+   20.0,
+   6.275
+  ],
+  "origen": "blender"
+ },
+ "jefe-cangrejo": {
+  "lote": "combate",
+  "triangulos": 1284,
+  "tam": [
+   13.86,
+   14.0,
+   5.275
+  ],
+  "origen": "blender"
+ },
+ "jefe-pulpo": {
+  "lote": "combate",
+  "triangulos": 1908,
+  "tam": [
+   29.812,
+   30.0,
+   16.514
+  ],
+  "origen": "blender"
+ },
+ "naufragio": {
+  "lote": "fondo",
+  "triangulos": 806,
+  "tam": [
+   19.688,
+   40.0,
+   21.921
+  ],
+  "origen": "blender"
+ },
+ "poblador-1": {
+  "lote": "pueblo",
+  "triangulos": 500,
+  "tam": [
+   2.706,
+   2.831,
+   5.0
+  ],
+  "origen": "blender"
+ },
+ "poblador-2": {
+  "lote": "pueblo",
+  "triangulos": 674,
+  "tam": [
+   3.284,
+   2.073,
+   5.0
+  ],
+  "origen": "blender"
+ },
+ "poblador-3": {
+  "lote": "pueblo",
+  "triangulos": 718,
+  "tam": [
+   3.123,
+   2.118,
+   5.0
+  ],
+  "origen": "blender"
+ },
+ "red-colgada": {
+  "lote": "pueblo",
+  "triangulos": 616,
+  "tam": [
+   6.0,
+   0.431,
+   5.143
+  ],
+  "origen": "blender"
+ },
+ "roca-1": {
+  "lote": "fondo",
+  "triangulos": 260,
+  "tam": [
+   14.0,
+   8.732,
+   6.629
+  ],
+  "origen": "blender"
+ },
+ "roca-2": {
+  "lote": "fondo",
+  "triangulos": 420,
+  "tam": [
+   7.971,
+   6.257,
+   14.0
+  ],
+  "origen": "blender"
+ },
+ "roca-3": {
+  "lote": "fondo",
+  "triangulos": 220,
+  "tam": [
+   14.0,
+   4.857,
+   10.397
+  ],
+  "origen": "blender"
+ },
+ "submarino": {
+  "lote": "combate",
+  "triangulos": 576,
+  "tam": [
+   1.686,
+   4.0,
+   1.866
+  ],
+  "origen": "blender"
+ },
+ "tesoro-cofre": {
+  "lote": "combate",
+  "triangulos": 460,
+  "tam": [
+   4.0,
+   3.143,
+   3.636
+  ],
+  "origen": "blender"
+ },
+ "tesoro-gema": {
+  "lote": "combate",
+  "triangulos": 76,
+  "tam": [
+   3.0,
+   3.0,
+   2.663
+  ],
+  "origen": "blender"
+ },
+ "tienda-forja": {
+  "lote": "pueblo",
+  "triangulos": 564,
+  "tam": [
+   17.397,
+   16.794,
+   18.0
+  ],
+  "origen": "blender"
+ },
+ "tienda-hangar": {
+  "lote": "pueblo",
+  "triangulos": 508,
+  "tam": [
+   14.633,
+   18.0,
+   14.204
+  ],
+  "origen": "blender"
+ },
+ "tienda-mercado": {
+  "lote": "pueblo",
+  "triangulos": 1040,
+  "tam": [
+   17.646,
+   18.0,
+   13.821
+  ],
+  "origen": "blender"
+ },
+ "tienda-taller": {
+  "lote": "pueblo",
+  "triangulos": 776,
+  "tam": [
+   18.0,
+   16.982,
+   14.098
+  ],
+  "origen": "blender"
+ },
+ "torpedo": {
+  "lote": "combate",
+  "triangulos": 236,
+  "tam": [
+   0.511,
+   1.6,
+   0.511
+  ],
+  "origen": "blender"
+ }
+}

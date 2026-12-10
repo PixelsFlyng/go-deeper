@@ -1,0 +1,443 @@
+{
+ "acantilado": {
+  "lote": "horizonte",
+  "grupo": "acantilado",
+  "lado": 300.0,
+  "color": null,
+  "forma": null
+ },
+ "alga-1": {
+  "lote": "fondo",
+  "grupo": "alga",
+  "lado": 10.0,
+  "color": null,
+  "forma": null
+ },
+ "alga-2": {
+  "lote": "fondo",
+  "grupo": "alga",
+  "lado": 10.0,
+  "color": null,
+  "forma": null
+ },
+ "ancla": {
+  "lote": "fondo",
+  "grupo": "ancla",
+  "lado": 8.0,
+  "color": null,
+  "forma": null
+ },
+ "arpon": {
+  "lote": "combate",
+  "grupo": "arpon",
+  "lado": 3.0,
+  "color": null,
+  "forma": null
+ },
+ "barril": {
+  "lote": "pueblo",
+  "grupo": "barril",
+  "lado": 3.0,
+  "color": null,
+  "forma": null
+ },
+ "bote-1": {
+  "lote": "pueblo",
+  "grupo": "bote",
+  "lado": 14.0,
+  "color": null,
+  "forma": null
+ },
+ "bote-2": {
+  "lote": "pueblo",
+  "grupo": "bote",
+  "lado": 18.0,
+  "color": null,
+  "forma": null
+ },
+ "bote-3": {
+  "lote": "pueblo",
+  "grupo": "bote",
+  "lado": 24.0,
+  "color": null,
+  "forma": null
+ },
+ "boya": {
+  "lote": "pueblo",
+  "grupo": "boya",
+  "lado": 3.0,
+  "color": null,
+  "forma": null
+ },
+ "cajon": {
+  "lote": "pueblo",
+  "grupo": "cajon",
+  "lado": 3.0,
+  "color": null,
+  "forma": null
+ },
+ "casa-1": {
+  "lote": "pueblo",
+  "grupo": "casa",
+  "lado": 16.0,
+  "color": null,
+  "forma": null
+ },
+ "casa-2": {
+  "lote": "pueblo",
+  "grupo": "casa",
+  "lado": 16.0,
+  "color": null,
+  "forma": null
+ },
+ "casa-3": {
+  "lote": "pueblo",
+  "grupo": "casa",
+  "lado": 16.0,
+  "color": null,
+  "forma": null
+ },
+ "casa-4": {
+  "lote": "pueblo",
+  "grupo": "casa",
+  "lado": 16.0,
+  "color": null,
+  "forma": null
+ },
+ "compuerta-panel": {
+  "lote": "combate",
+  "grupo": "compuerta",
+  "lado": 40.0,
+  "color": null,
+  "forma": null
+ },
+ "compuerta-trozo": {
+  "lote": "combate",
+  "grupo": "compuerta",
+  "lado": 6.0,
+  "color": null,
+  "forma": null
+ },
+ "coral-1": {
+  "lote": "fondo",
+  "grupo": "coral",
+  "lado": 6.0,
+  "color": null,
+  "forma": null
+ },
+ "coral-2": {
+  "lote": "fondo",
+  "grupo": "coral",
+  "lado": 6.0,
+  "color": null,
+  "forma": null
+ },
+ "coral-3": {
+  "lote": "fondo",
+  "grupo": "coral",
+  "lado": 6.0,
+  "color": null,
+  "forma": null
+ },
+ "criatura-abyssseraph": {
+  "lote": "criaturas",
+  "grupo": "criatura",
+  "lado": 6.0,
+  "color": [
+   255,
+   224,
+   138
+  ],
+  "forma": "raya"
+ },
+ "criatura-bubblejelly": {
+  "lote": "criaturas",
+  "grupo": "criatura",
+  "lado": 2.5,
+  "color": [
+   170,
+   240,
+   255
+  ],
+  "forma": "medusa"
+ },
+ "criatura-dusksquid": {
+  "lote": "criaturas",
+  "grupo": "criatura",
+  "lado": 3.0,
+  "color": [
+   110,
+   150,
+   230
+  ],
+  "forma": "calamar"
+ },
+ "criatura-echoeel": {
+  "lote": "criaturas",
+  "grupo": "criatura",
+  "lado": 4.0,
+  "color": [
+   123,
+   169,
+   244
+  ],
+  "forma": "anguila"
+ },
+ "criatura-glimmerfish": {
+  "lote": "criaturas",
+  "grupo": "criatura",
+  "lado": 2.0,
+  "color": [
+   120,
+   230,
+   220
+  ],
+  "forma": "pez"
+ },
+ "criatura-gloomangler": {
+  "lote": "criaturas",
+  "grupo": "criatura",
+  "lado": 3.5,
+  "color": [
+   151,
+   123,
+   244
+  ],
+  "forma": "pez"
+ },
+ "criatura-lanternray": {
+  "lote": "criaturas",
+  "grupo": "criatura",
+  "lado": 4.0,
+  "color": [
+   255,
+   224,
+   138
+  ],
+  "forma": "raya"
+ },
+ "criatura-moonscale": {
+  "lote": "criaturas",
+  "grupo": "criatura",
+  "lado": 4.5,
+  "color": [
+   230,
+   240,
+   255
+  ],
+  "forma": "pez"
+ },
+ "criatura-prismjelly": {
+  "lote": "criaturas",
+  "grupo": "criatura",
+  "lado": 3.5,
+  "color": [
+   200,
+   170,
+   255
+  ],
+  "forma": "medusa"
+ },
+ "criatura-starmaw": {
+  "lote": "criaturas",
+  "grupo": "criatura",
+  "lado": 5.0,
+  "color": [
+   255,
+   120,
+   160
+  ],
+  "forma": "pez"
+ },
+ "criatura-voideel": {
+  "lote": "criaturas",
+  "grupo": "criatura",
+  "lado": 5.0,
+  "color": [
+   110,
+   80,
+   200
+  ],
+  "forma": "anguila"
+ },
+ "cristal": {
+  "lote": "fondo",
+  "grupo": "cristal",
+  "lado": 6.0,
+  "color": null,
+  "forma": null
+ },
+ "faro": {
+  "lote": "horizonte",
+  "grupo": "faro",
+  "lado": 30.0,
+  "color": null,
+  "forma": null
+ },
+ "farol": {
+  "lote": "pueblo",
+  "grupo": "farol",
+  "lado": 6.0,
+  "color": null,
+  "forma": null
+ },
+ "isla-1": {
+  "lote": "horizonte",
+  "grupo": "isla",
+  "lado": 160.0,
+  "color": null,
+  "forma": null
+ },
+ "isla-2": {
+  "lote": "horizonte",
+  "grupo": "isla",
+  "lado": 120.0,
+  "color": null,
+  "forma": null
+ },
+ "jefe-anguila": {
+  "lote": "combate",
+  "grupo": "jefe",
+  "lado": 20.0,
+  "color": [
+   90,
+   120,
+   220
+  ],
+  "forma": "anguila"
+ },
+ "jefe-cangrejo": {
+  "lote": "combate",
+  "grupo": "jefe",
+  "lado": 14.0,
+  "color": [
+   230,
+   110,
+   80
+  ],
+  "forma": "cangrejo"
+ },
+ "jefe-pulpo": {
+  "lote": "combate",
+  "grupo": "jefe",
+  "lado": 30.0,
+  "color": [
+   120,
+   70,
+   200
+  ],
+  "forma": "pulpo"
+ },
+ "naufragio": {
+  "lote": "fondo",
+  "grupo": "naufragio",
+  "lado": 40.0,
+  "color": null,
+  "forma": null
+ },
+ "poblador-1": {
+  "lote": "pueblo",
+  "grupo": "poblador",
+  "lado": 5.0,
+  "color": null,
+  "forma": null
+ },
+ "poblador-2": {
+  "lote": "pueblo",
+  "grupo": "poblador",
+  "lado": 5.0,
+  "color": null,
+  "forma": null
+ },
+ "poblador-3": {
+  "lote": "pueblo",
+  "grupo": "poblador",
+  "lado": 5.0,
+  "color": null,
+  "forma": null
+ },
+ "red-colgada": {
+  "lote": "pueblo",
+  "grupo": "red",
+  "lado": 6.0,
+  "color": null,
+  "forma": null
+ },
+ "roca-1": {
+  "lote": "fondo",
+  "grupo": "roca",
+  "lado": 14.0,
+  "color": null,
+  "forma": null
+ },
+ "roca-2": {
+  "lote": "fondo",
+  "grupo": "roca",
+  "lado": 14.0,
+  "color": null,
+  "forma": null
+ },
+ "roca-3": {
+  "lote": "fondo",
+  "grupo": "roca",
+  "lado": 14.0,
+  "color": null,
+  "forma": null
+ },
+ "submarino": {
+  "lote": "combate",
+  "grupo": "submarino",
+  "lado": 4.0,
+  "color": null,
+  "forma": null
+ },
+ "tesoro-cofre": {
+  "lote": "combate",
+  "grupo": "tesoro",
+  "lado": 4.0,
+  "color": null,
+  "forma": null
+ },
+ "tesoro-gema": {
+  "lote": "combate",
+  "grupo": "tesoro",
+  "lado": 3.0,
+  "color": null,
+  "forma": null
+ },
+ "tienda-forja": {
+  "lote": "pueblo",
+  "grupo": "tienda",
+  "lado": 18.0,
+  "color": null,
+  "forma": null
+ },
+ "tienda-hangar": {
+  "lote": "pueblo",
+  "grupo": "tienda",
+  "lado": 18.0,
+  "color": null,
+  "forma": null
+ },
+ "tienda-mercado": {
+  "lote": "pueblo",
+  "grupo": "tienda",
+  "lado": 18.0,
+  "color": null,
+  "forma": null
+ },
+ "tienda-taller": {
+  "lote": "pueblo",
+  "grupo": "tienda",
+  "lado": 18.0,
+  "color": null,
+  "forma": null
+ },
+ "torpedo": {
+  "lote": "combate",
+  "grupo": "torpedo",
+  "lado": 1.6,
+  "color": null,
+  "forma": null
+ }
+}
